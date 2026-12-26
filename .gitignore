@@ -1,0 +1,10 @@
+# Python
+.venv
+__pycache__/
+*.pyc
+
+# ArchiveBox archive: gigabytes of data, kept out of git
+data/
+
+# macOS
+.DS_Store
